@@ -5,8 +5,8 @@ const btnChoose1 = document.getElementById('btnChoose1')
 const btnChoose2 = document.getElementById('btnChoose2')
 const result1 = document.getElementById('result')
 const price1 = document.getElementById('price')
-const baliz92 = 56.00
-const baliz95 = 60.00
+const baliz92 = 64.30
+const baliz95 = 69.00
 
 let whoChooseBtn = ''
 let resultBtnStatus = false
